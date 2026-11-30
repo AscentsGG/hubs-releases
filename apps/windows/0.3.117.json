@@ -1,0 +1,21 @@
+{
+  "format": "hubs-app-library/1",
+  "app": "windows",
+  "version": "0.3.117",
+  "build": 417,
+  "releasedAt": "2026-11-30T07:28:21.000Z",
+  "download": {
+    "url": "https://thehubs.gg/downloads/windows-native/0.3.117/Hubs-0.3.117-win-x64.zip",
+    "sha256": "2a68e143ba7bb81a078a088eecb456ba6238af28536b1ae2135c1bfd7e76f1d9",
+    "bytes": 172372178
+  },
+  "library": {
+    "path": "hubs_mls_ffi.dll",
+    "repository": "https://github.com/AscentsGG/hubs-encryption",
+    "commit": "c716f528a8519f493f2f8ff9c4f82eaea2fe71aa",
+    "rebuild": "rust/hubs-mls-ffi/build-reproducible.ps1",
+    "compare": "rust/hubs-mls-ffi/compare-dll.py",
+    "authenticodeDigest": "172b0988c81e907627b9bd160ff066b9a99d8f8af4d9580d3d629bd623ab4bb7"
+  },
+  "signedAt": "2026-11-30T07:31:06Z"
+}
